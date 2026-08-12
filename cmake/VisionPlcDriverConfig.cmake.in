@@ -1,0 +1,9 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+
+if(NOT TARGET VisionPlc::vision_plc_driver)
+    include("${CMAKE_CURRENT_LIST_DIR}/VisionPlcDriverTargets.cmake")
+endif()
+
+check_required_components(VisionPlcDriver)
