@@ -1,37 +1,32 @@
-# 构建与安装产物
-build/
-build_*/
-out/
-install/
-cmake-build-*/
-**/CMakeFiles/
-**/CMakeCache.txt
-**/cmake_install.cmake
-**/Makefile
-**/*.vcxproj
-**/*.vcxproj.filters
-**/*.sln
+# Build / install outputs
+/build/
+/build_*/
+/out/
+/install/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.vcxproj
+*.vcxproj.filters
+*.sln
 **/x64/
 **/Win32/
 **/Debug/
 **/Release/
 **/RelWithDebInfo/
 **/MinSizeRel/
-**/*.dir/
-**/ZERO_CHECK/
-**/ALL_BUILD/
-**/INSTALL/
-**/RUN_TESTS/
-**/Nightly*/
-**/Continuous*/
-**/Experimental*/
-**/Testing/
-**/CTestTestfile.cmake
-**/install_manifest.txt
-**/compile_commands.json
-**/.cmake/
+*.dir/
+ZERO_CHECK/
+ALL_BUILD/
+INSTALL/
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+.cmake/
 
-# 编译与中间文件
+# Object / binary
 *.obj
 *.o
 *.a
@@ -45,46 +40,39 @@ cmake-build-*/
 *.ipdb
 *.iobj
 *.pch
-*.gch
-*.sbr
-*.res
-*.map
 *.log
 *.tlog
 *.lastbuildstate
 *.recipe
+*.7z
+*.zip
 
-# Qt / AUTOMOC
-**/moc_*.cpp
-**/ui_*.h
-**/qrc_*.cpp
-**/*_autogen/
-**/moc_predefs.h
+# Qt AUTOMOC
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+*_autogen/
+moc_predefs.h
 
-# IDE / 编辑器
+# IDE
 .vs/
 .vscode/
 .idea/
 *.user
 *.user.*
 *.suo
-*.ncb
-*.aps
-*.opendb
 *.VC.db
 *.VC.opendb
 CMakeSettings.json
-CMakePresets.json
 
-# Cursor 本地配置（不作为工程源码提交）
+# Cursor local
 .cursor/
 
-# 运行时本地配置与日志
+# Local runtime config
+plc_debug.json
 **/plc_debug.json
-*.log
-logs/
 
-# 系统杂项
+# OS junk
 Thumbs.db
 Desktop.ini
 .DS_Store
